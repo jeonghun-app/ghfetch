@@ -5,6 +5,6 @@ on:
   workflow_dispatch:
 jobs:
   fetch:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - run: echo hello-azure && curl -s -m 10 https://api.ipify.org

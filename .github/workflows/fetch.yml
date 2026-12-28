@@ -1,7 +1,6 @@
 name: fetch
 on:
   push:
-    paths: ['probe.txt']
   workflow_dispatch:
 jobs:
   fetch:
